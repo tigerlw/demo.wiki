@@ -4,3 +4,11 @@ Welcome to the demo wiki!
 |:----|:---|
 |liuwei|30|
 
+
+
+CREATE USER 'tpss_dwh'@'10.7.%' IDENTIFIED BY 'tpss_dwhusercmRzQDIwMTY=';
+
+grant select,insert,update,delete on tpss_dwh.* to tpss_dwh@'10.7.%' identified by 'tpss_dwhusercmRzQDIwMTY=';
+
+flush privileges;
+
