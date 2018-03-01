@@ -12,3 +12,5 @@ grant select,insert,update,delete on tpss_dwh.* to tpss_dwh@'10.7.%' identified 
 
 flush privileges;
 
+https://github.com/xubinux/xbin-store
+
