@@ -14,3 +14,20 @@ flush privileges;
 
 https://github.com/xubinux/xbin-store
 
+
+
+mkfs -t xfs /dev/xvdf
+
+sudo mount -t xfs /dev/xvdf /data
+
+dd if=/dev/xvda of=/dev/xvdf
+
+
+sudo parted /dev/xvdf1 print
+
+sudo mount -t xfs /dev/xvdf /home/ec2-user
+
+dumpe2fs -h /dev/xvdf
+
+/dev/xvdf: UUID="1913d690-304a-48e5-b762-874367372742" TYPE="xfs"
+
