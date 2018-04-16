@@ -14,6 +14,8 @@ flush privileges;
 
 https://github.com/xubinux/xbin-store
 
+https://developer.amazonservices.com
+
 
 
 mkfs -t xfs /dev/xvdf
