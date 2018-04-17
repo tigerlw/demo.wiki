@@ -33,3 +33,5 @@ dumpe2fs -h /dev/xvdf
 
 /dev/xvdf: UUID="1913d690-304a-48e5-b762-874367372742" TYPE="xfs"
 
+https://www.zhihu.com/question/36295535
+
